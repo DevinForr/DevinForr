@@ -5,7 +5,7 @@ SQL
 Python
 Node JS
 
-Feel free to add me on linkedin
+Feel free to add me on linkedin: https://www.linkedin.com/in/devin-forrest-aa5317260/
 
 <!--
 **DevinForr/DevinForr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
