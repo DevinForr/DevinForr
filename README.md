@@ -1,4 +1,11 @@
-## Hi there 👋
+Welcome to my GitHub profile. I am a developer with experience in backend and cloud development
+
+My favourite technologies:
+SQL
+Python
+Node JS
+
+Feel free to add me on linkedin
 
 <!--
 **DevinForr/DevinForr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
